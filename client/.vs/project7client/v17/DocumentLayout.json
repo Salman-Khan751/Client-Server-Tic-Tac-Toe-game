@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TIK TAK\\project7client\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95CDA704-CC70-4A86-965B-FC306C88812D}|project7client\\project7client.csproj|d:\\tik tak\\project7client\\project7client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95CDA704-CC70-4A86-965B-FC306C88812D}|project7client\\project7client.csproj|solutionrelative:project7client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95CDA704-CC70-4A86-965B-FC306C88812D}|project7client\\project7client.csproj|d:\\tik tak\\project7client\\project7client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95CDA704-CC70-4A86-965B-FC306C88812D}|project7client\\project7client.csproj|solutionrelative:project7client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95CDA704-CC70-4A86-965B-FC306C88812D}|project7client\\project7client.csproj|d:\\tik tak\\project7client\\project7client\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95CDA704-CC70-4A86-965B-FC306C88812D}|project7client\\project7client.csproj|solutionrelative:project7client\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95CDA704-CC70-4A86-965B-FC306C88812D}|project7client\\project7client.csproj|D:\\TIK TAK\\project7client\\project7client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95CDA704-CC70-4A86-965B-FC306C88812D}|project7client\\project7client.csproj|solutionrelative:project7client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\TIK TAK\\project7client\\project7client\\Form1.cs",
+              "RelativeDocumentMoniker": "project7client\\Form1.cs",
+              "ToolTip": "D:\\TIK TAK\\project7client\\project7client\\Form1.cs",
+              "RelativeToolTip": "project7client\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T15:43:35.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TIK TAK\\project7client\\project7client\\Program.cs",
+              "RelativeDocumentMoniker": "project7client\\Program.cs",
+              "ToolTip": "D:\\TIK TAK\\project7client\\project7client\\Program.cs",
+              "RelativeToolTip": "project7client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T15:42:50.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\TIK TAK\\project7client\\project7client\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "project7client\\Form1.Designer.cs",
+              "ToolTip": "D:\\TIK TAK\\project7client\\project7client\\Form1.Designer.cs",
+              "RelativeToolTip": "project7client\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T15:42:44.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\TIK TAK\\project7client\\project7client\\Form1.cs",
+              "RelativeDocumentMoniker": "project7client\\Form1.cs",
+              "ToolTip": "D:\\TIK TAK\\project7client\\project7client\\Form1.cs [Design]",
+              "RelativeToolTip": "project7client\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T15:42:43.746Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\Acer\source\repos\project7server\project7server\bin\Debug\project7server.exe
+C:\Users\Acer\source\repos\project7server\project7server\bin\Debug\project7server.exe.config
+C:\Users\Acer\source\repos\project7server\project7server\obj\Debug\project7server.csproj.AssemblyReference.cache
+C:\Users\Acer\source\repos\project7server\project7server\obj\Debug\project7server.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\project7server\project7server\obj\Debug\project7server.exe
+C:\Users\Acer\source\repos\project7server\project7server\obj\Debug\project7server.pdb
+C:\Users\Acer\source\repos\project7server\project7server\bin\Debug\project7server.pdb

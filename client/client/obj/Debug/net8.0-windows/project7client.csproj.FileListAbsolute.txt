@@ -1,0 +1,32 @@
+C:\Users\Acer\source\repos\project7client\project7client\bin\Debug\net8.0-windows\project7client.exe
+C:\Users\Acer\source\repos\project7client\project7client\bin\Debug\net8.0-windows\project7client.deps.json
+C:\Users\Acer\source\repos\project7client\project7client\bin\Debug\net8.0-windows\project7client.runtimeconfig.json
+C:\Users\Acer\source\repos\project7client\project7client\bin\Debug\net8.0-windows\project7client.dll
+C:\Users\Acer\source\repos\project7client\project7client\bin\Debug\net8.0-windows\project7client.pdb
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\UnifiedClient.Form1.resources
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\project7client.csproj.GenerateResource.cache
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\project7client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\project7client.AssemblyInfoInputs.cache
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\project7client.AssemblyInfo.cs
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\project7client.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\project7client.dll
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\refint\project7client.dll
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\project7client.pdb
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\project7client.genruntimeconfig.cache
+C:\Users\Acer\source\repos\project7client\project7client\obj\Debug\net8.0-windows\ref\project7client.dll
+D:\TIK TAK\project7client\project7client\bin\Debug\net8.0-windows\project7client.exe
+D:\TIK TAK\project7client\project7client\bin\Debug\net8.0-windows\project7client.deps.json
+D:\TIK TAK\project7client\project7client\bin\Debug\net8.0-windows\project7client.runtimeconfig.json
+D:\TIK TAK\project7client\project7client\bin\Debug\net8.0-windows\project7client.dll
+D:\TIK TAK\project7client\project7client\bin\Debug\net8.0-windows\project7client.pdb
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\UnifiedClient.Form1.resources
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\project7client.csproj.GenerateResource.cache
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\project7client.GeneratedMSBuildEditorConfig.editorconfig
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\project7client.AssemblyInfoInputs.cache
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\project7client.AssemblyInfo.cs
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\project7client.csproj.CoreCompileInputs.cache
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\project7client.dll
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\refint\project7client.dll
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\project7client.pdb
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\project7client.genruntimeconfig.cache
+D:\TIK TAK\project7client\project7client\obj\Debug\net8.0-windows\ref\project7client.dll
